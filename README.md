@@ -1,0 +1,1 @@
+TrueScan is a machine learning-based application that detects fake news articles using Natural Language Processing (NLP) techniques and ML models. It analyzes the content of news articles and predicts whether the information is real or fake, helping fight misinformation online.
